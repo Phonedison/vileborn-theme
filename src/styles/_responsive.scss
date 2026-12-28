@@ -1,0 +1,26 @@
+.cc-theme-active .vileborn.sheet.actor .vileborn-sheet-body,
+.cc-preview {
+  container: cc-sheet / inline-size;
+  min-inline-size: 0;
+}
+
+.cc-theme-active .vileborn.sheet.actor .vileborn-sheet-body {
+
+  .vileborn-approaches,
+  .vileborn-conditions,
+  .vileborn-traits {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr));
+    min-inline-size: 0;
+  }
+
+  .vileborn-header input,
+  .vileborn-inline input {
+    min-inline-size: min(100%, 8rem);
+  }
+}
+
+@container cc-sheet (width < 560px) {
+  .cc-theme-active .vileborn.sheet.actor .vileborn-sheet-body .vileborn-approaches {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
