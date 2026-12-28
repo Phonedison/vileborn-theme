@@ -11,7 +11,7 @@ const width = $<HTMLInputElement>("width");
 const resize = () => {
   preview.style.inlineSize = `${width.value}px`;
   $<HTMLOutputElement>("size").value =
-    `${width.value} px (limitado ao espaço disponível)`;
+    `${width.value} px (limited to available space)`;
 };
 
 width.addEventListener("input", resize);
@@ -23,7 +23,7 @@ $<HTMLButtonElement>("theme").addEventListener("click", () => {
   preview.dataset.theme = light ? "light" : "dark";
 
   const button = $<HTMLButtonElement>("theme");
-  button.textContent = light ? "Tema escuro" : "Tema claro";
+  button.textContent = light ? "Dark theme" : "Light theme";
   button.setAttribute("aria-pressed", String(light));
 });
 
@@ -77,3 +77,62 @@ markers("wounds", ["Ferida 1", "Ferida 2", "Ferida 3", "Fora de jogo"]);
     $("conditions").append(label);
   },
 );
+
+const swatches = [
+  "bg",
+  "panel",
+  "raised",
+  "ink",
+  "muted",
+  "accent",
+  "wound",
+  "darkness",
+  "gold",
+  "line",
+  "control-border",
+  "success",
+  "warning",
+  "info",
+];
+
+for (const token of swatches) {
+  const item = document.createElement("div");
+  item.className = "swatch";
+
+  const sample = document.createElement("span");
+  sample.className = "swatch-color";
+  sample.style.background = `var(--cc-${token})`;
+
+  const name = document.createElement("code");
+  name.textContent = `--cc-${token}`;
+
+  const value = document.createElement("small");
+  value.dataset.token = token;
+  item.append(sample, name, value);
+
+  $("swatches").append(item);
+}
+
+function updateSwatches() {
+  const style = getComputedStyle(preview);
+  preview.querySelectorAll<HTMLElement>("[data-token]").forEach((el) => {
+    el.textContent = style.getPropertyValue(`--cc-${el.dataset.token}`).trim();
+  });
+}
+
+$("theme").addEventListener("click", updateSwatches);
+updateSwatches();
+
+for (let i = 1; i <= 7; i++) {
+  const row = document.createElement("div");
+  row.className = "space-sample";
+  const bar = document.createElement("span");
+  bar.style.inlineSize = `var(--cc-space-${i})`;
+  row.append(
+    bar,
+    document.createTextNode(
+      `space-${i} · ${getComputedStyle(preview).getPropertyValue(`--cc-space-${i}`).trim()}`,
+    ),
+  );
+  $("spacing").append(row);
+}
