@@ -1,3 +1,9 @@
+# v0.5.1 — Character sheet refinement
+
+- Compact identity header, navigation above approaches and reduced vertical spacing.
+- Provisional action glyphs with native labels, focus/hover descriptions and reversible decoration.
+- Preserve all native buttons, data attributes and permission states.
+
 # v0.5.0 — Responsive character sheet
 
 - Opt-in native character sheet composition with four tabs and persistent approaches.
