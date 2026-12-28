@@ -1,4 +1,4 @@
-# Vileborn Theme — Codex Crepuscular 0.2.0
+# Vileborn Theme — Codex Crepuscular 0.4.0
 
 Editorial Gothic UI. Targeting Vileborn System 1.0.0 and Foundry 14.371.
 
@@ -25,3 +25,7 @@ Edit `src/foundations/tokens.json`, run `npm run tokens` and `npm run check`. Se
 ## Primitives (0.3.0)
 
 See [component contracts](docs/design/primitives.md). The gallery demonstrates local state only.
+
+## Mechanical components (0.4.0)
+
+See [presentation contract](docs/design/mechanics.md). The new gallery section demonstrates intents and read-only states, without replacing the Foundry sheet.
