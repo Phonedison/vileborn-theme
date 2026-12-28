@@ -1,4 +1,5 @@
 export interface ThemeHost {
+  i18n?: { localize(key: string): string };
   system?: { id?: string };
   settings?: {
     register(
@@ -19,5 +20,10 @@ export interface ThemeHost {
 }
 
 export interface HookHost {
+  on(
+    event: string,
+    callback: (application: object, element: HTMLElement) => void,
+  ): void;
+
   once(event: string, callback: () => void): void;
 }
