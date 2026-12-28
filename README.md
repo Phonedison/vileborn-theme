@@ -21,3 +21,7 @@ Static testing and type-checking are performed; actual execution in Foundry and 
 ## Design tokens
 
 Edit `src/foundations/tokens.json`, run `npm run tokens` and `npm run check`. See `docs/design/tokens.md`. The gallery includes token swatches, typography, spacing and interaction states.
+
+## Primitives (0.3.0)
+
+See [component contracts](docs/design/primitives.md). The gallery demonstrates local state only.
