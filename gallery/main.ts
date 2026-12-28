@@ -1,6 +1,7 @@
 import { bindMarkers, bindTabs } from "../src/primitives/interaction";
 import "../src/styles/main.scss";
 import "./gallery.scss";
+import { mountMechanics } from "./mechanics";
 
 const $ = <T extends HTMLElement>(id: string) =>
   document.getElementById(id) as T;
@@ -163,3 +164,9 @@ required.addEventListener("input", () => {
     ? "Enter a value."
     : "Value entered.";
 });
+
+mountMechanics(
+  $("mechanics-library"),
+  $("mechanics-feedback"),
+  $<HTMLInputElement>("mechanics-readonly"),
+);
