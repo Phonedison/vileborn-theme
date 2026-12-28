@@ -2,7 +2,7 @@
   "id": "vileborn-theme",
   "title": "Vileborn — Twilight Theme",
   "description": "Standalone Gothic UI theme for Vileborn.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14.371",
