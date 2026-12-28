@@ -1,0 +1,58 @@
+#character-specimen {
+  max-inline-size: 100%;
+  margin-inline: auto;
+  background: #191f26;
+  color: #e7e4dc;
+}
+
+#character-specimen .vileborn-sheet-body {
+  min-inline-size: 0;
+}
+
+#character-specimen .vileborn-header,
+#character-specimen .vileborn-inline,
+#character-specimen .vileborn-roll-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  align-items: center;
+}
+
+#character-specimen :is(.vileborn-approaches, .vileborn-conditions, .vileborn-traits, .vileborn-backgrounds) {
+  display: grid;
+  gap: .5rem;
+}
+
+#character-specimen :is(.vileborn-approach, .vileborn-condition, .vileborn-background-card) {
+  display: grid;
+  gap: .35rem;
+  padding: .5rem;
+  min-inline-size: 0;
+  border: 1px solid var(--cc-line, #65717b);
+}
+
+#character-specimen label {
+  display: grid;
+  gap: .25rem;
+  min-inline-size: 0;
+}
+
+#character-specimen .specimen-portrait {
+  display: grid;
+  place-items: center;
+  background: #203c46;
+  color: #e7e4dc;
+  font: 2rem Georgia, serif;
+}
+
+#character-specimen .vileborn-header input {
+  flex: 1;
+}
+
+#character-specimen * {
+  box-sizing: border-box;
+}
+
+.lab>header a {
+  color: #98b9bb;
+}
