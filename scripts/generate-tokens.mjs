@@ -21,6 +21,12 @@ ${declarations({ ...common, ...themes.dark, ...semantic })}
 .cc-preview[data-theme="light"], .cc-theme-active.theme-light .vileborn.sheet.actor .vileborn-sheet-body, .cc-theme-active .theme-light .vileborn.sheet.actor .vileborn-sheet-body, .cc-theme-active .vileborn.sheet.actor.theme-light .vileborn-sheet-body {
 ${declarations(themes.light)}
 }
+.cc-theme-active .vileborn.sheet.actor .vileborn-sheet-body.cc-character-layout[data-cc-theme="dark"] {
+${declarations(themes.dark)}
+}
+.cc-theme-active .vileborn.sheet.actor .vileborn-sheet-body.cc-character-layout[data-cc-theme="light"] {
+${declarations(themes.light)}
+}
 `;
 
 const normalizeLineEndings = (content) => content.replace(/\r\n/g, "\n");
