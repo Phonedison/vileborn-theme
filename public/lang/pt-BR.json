@@ -2,6 +2,16 @@
   "CODEX": {
     "Enabled": "Ativar Editorial Gothic UI",
     "Hint": "Ativa a base visual experimental neste cliente. Nenhum dado de jogo é alterado.",
-    "Ready": "Codex Crepuscular inicializado."
+    "Ready": "Codex Crepuscular inicializado.",
+    "Tab": {
+      "overview": "Visão geral",
+      "powers": "Poderes",
+      "social": "Vínculos",
+      "progression": "Progressão"
+    },
+    "SheetNavigation": "Seções do personagem",
+    "SwitchTheme": "Alternar tema",
+    "Noctis": "Noctis",
+    "Scriptorium": "Scriptorium"
   }
 }
