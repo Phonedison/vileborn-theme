@@ -1,4 +1,4 @@
-# Vileborn Theme — Codex Crepuscular 0.5.0
+# Vileborn Theme — Codex Crepuscular 0.5.1
 
 Editorial Gothic UI. Targeting Vileborn System 1.0.0 and Foundry 14.371.
 
@@ -30,6 +30,6 @@ See [component contracts](docs/design/primitives.md). The gallery demonstrates l
 
 See [presentation contract](docs/design/mechanics.md). The new gallery section demonstrates intents and read-only states, without replacing the Foundry sheet.
 
-## Character sheet (0.5.0)
+## Character sheet (0.5.1)
 
 See [integration contract](docs/design/character-sheet.md). Native actions and forms are retained.
