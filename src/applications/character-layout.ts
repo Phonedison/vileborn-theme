@@ -1,4 +1,5 @@
 import { bindTabs } from "../primitives/interaction";
+import { refineApproachControls } from "./approach-controls";
 import { locateSections } from "./character-structure";
 
 export const CHARACTER_TABS = [
@@ -138,11 +139,18 @@ export const mountCharacterLayout = (
     status.append(item);
   }
 
+  const approaches = panel(sections.approaches, "cc-sheet-approaches");
+  const actionHint = create("p", "cc-approach-hint");
+  actionHint.textContent = localize("CODEX.ApproachActionHint");
+  approaches.append(actionHint);
+
+  const restoreApproaches = refineApproachControls(approaches, actionHint);
+
   shell.append(
     panel(sections.header, "cc-sheet-hero"),
-    panel(sections.approaches, "cc-sheet-approaches"),
-    status,
     nav,
+    status,
+    approaches,
     ...pages.values(),
   );
 
@@ -158,6 +166,7 @@ export const mountCharacterLayout = (
   tabs.addEventListener("keydown", remember);
   mounted.set(body, () => {
     unbind();
+    restoreApproaches();
     tabs.removeEventListener("click", remember);
     tabs.removeEventListener("keydown", remember);
 
