@@ -69,6 +69,10 @@ body {
 }
 
 .cc-preview nav {
+  z-index: 999;
+  padding-top: 4px;
+  margin-bottom: -2px;
+  gap: 2px;
   display: flex;
   flex-wrap: wrap;
   border-bottom: 1px solid var(--cc-line);
