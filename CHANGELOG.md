@@ -1,3 +1,9 @@
+# v0.3.0 — Primitives
+
+- Opt-in scoped styles for controls, panels, tags, markers and tabs.
+- Interactive gallery and keyboard navigation helpers.
+- Regression test for Windows line endings.
+
 # Changelog
 
 ## 0.2.0
