@@ -1,5 +1,5 @@
 # Changelog
 
-## 0.1.0 — Início
+## 0.1.0 — Start
 
-Infraestrutura, manifesto, idiomas, integração opt-in, galeria responsiva inicial e testes.
+Infrastructure, manifest, languages, opt-in integration, initial responsive gallery, and testing.
