@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <title>Strength — Gothic crossed swords</title>
+  <defs>
+    <mask id="engraving" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
+      <rect width="64" height="64" fill="white"/>
+      <path d="M15 13 27 25M49 13 37 25" stroke="black" stroke-width="2.2" stroke-linecap="round"/>
+    </mask>
+  </defs>
+  <g mask="url(#engraving)" fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Two broad, pointed blades, deliberately separated at the crossing. -->
+    <path d="M9 5 20 10 44 35 35 44 11 20Z" stroke-width="1.2"/>
+    <path d="M55 5 53 20 29 44 20 35 44 10Z" stroke-width="1.2"/>
+    <path d="M17 35 29 47M47 35 35 47" stroke-width="3.4"/>
+    <path d="M22 43 11 54M42 43 53 54" stroke-width="4.5"/>
+    <path d="M7 52 12 57 9 60 4 55ZM57 52 60 55 55 60 52 57Z" stroke-width="1"/>
+  </g>
+</svg>
