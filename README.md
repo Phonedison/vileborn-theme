@@ -1,0 +1,1 @@
+Estudos e conceitos futuros.
