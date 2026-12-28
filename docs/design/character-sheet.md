@@ -1,4 +1,4 @@
-# Responsive character sheet (0.5.0)
+# Responsive character sheet (0.5.1)
 
 The module is opt-in per client. It uses the Foundry v14 `renderApplicationV2` hook and the native Vileborn 1.0.0 character template, not a replacement actor sheet or a separate rules engine. Native elements are moved, not cloned or re-rendered. Their form names, disabled state, action attributes and nested command groups are retained. Unrecognized structures are left untouched. The module does not change actor data or issue commands.
 
@@ -14,6 +14,10 @@ The module is opt-in per client. It uses the Foundry v14 `renderApplicationV2` h
 - Local window state: selected tab and Noctis/Scriptorium choice persist across native renders of the same application instance. No world settings or documents are written by these controls.
 
 The existing form is retained. Tabs hide panels but do not disable their native controls, so named fields remain part of the same form. Do not move buttons out of their command groups. No synthetic roll calls are issued. The preview uses the same composition function with mock markup.
+
+## Compact controls (0.5.1)
+
+Navigation is placed before the approaches so tabs are reachable without scrolling past six cards. Native test, reaction, dark test, heritage exploration and apply buttons retain their original DOM nodes and command attributes; temporary icon markers, accessible names and titles are restored on unmount. The text label remains in the DOM, with a visible hover/focus description. Unknown actions retain text. Icons are provisional CSS masks, not final artwork.
 
 ## Validation
 
