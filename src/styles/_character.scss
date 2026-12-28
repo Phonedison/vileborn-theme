@@ -1,0 +1,237 @@
+.cc-theme-active .vileborn.sheet.actor.character .vileborn-sheet-body.cc-character-layout {
+  display: block;
+  background: var(--cc-bg);
+  color: var(--cc-ink);
+  font: var(--cc-text-sm)/var(--cc-leading) var(--cc-font-ui);
+  padding: var(--cc-space-3);
+  overflow-wrap: anywhere;
+
+  .cc-character-shell,
+  .cc-sheet-page,
+  .cc-sheet-identity,
+  .cc-sheet-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    min-inline-size: 0;
+    gap: var(--cc-space-3);
+    align-content: start;
+  }
+
+  .cc-sheet-page[hidden] {
+    display: none !important;
+  }
+
+  .cc-sheet-panel {
+    background: var(--cc-panel);
+    border: 1px solid var(--cc-line);
+    border-radius: var(--cc-radius-md);
+    padding: var(--cc-space-3);
+  }
+
+  .cc-sheet-hero .vileborn-header {
+    gap: var(--cc-space-4);
+    padding: var(--cc-space-3);
+    background: linear-gradient(110deg, #10171e, #203c46 65%, #10171e);
+    color: #f1eee7;
+    border-radius: var(--cc-radius-sm);
+  }
+
+  .vileborn-portrait {
+    inline-size: 88px;
+    block-size: 104px;
+    object-fit: cover;
+    border-radius: var(--cc-radius-sm);
+  }
+
+  .vileborn-header input {
+    flex: 1 1 8rem;
+    inline-size: 100%;
+    font: var(--cc-text-title)/1.2 var(--cc-font-title);
+    min-inline-size: 0;
+  }
+
+  .cc-sheet-hero .vileborn-header input {
+    color: #f1eee7;
+    background: #10171e;
+    border-color: #91aeb2;
+  }
+
+  h2,
+  h3,
+  h4,
+  legend {
+    color: var(--cc-accent);
+    font-family: var(--cc-font-title);
+    margin: 0;
+    border: 0;
+    overflow-wrap: anywhere;
+  }
+
+  h2 {
+    font-size: var(--cc-text-lg);
+  }
+
+  p,
+  ul,
+  ol {
+    margin-block: var(--cc-space-1);
+  }
+
+  small {
+    color: var(--cc-muted);
+  }
+
+  :is(input, select, textarea, button) {
+    color: var(--cc-ink);
+    background: var(--cc-raised);
+    border: 1px solid var(--cc-control-border);
+    border-radius: var(--cc-radius-sm);
+    max-inline-size: 100%;
+    min-inline-size: 0;
+    font-family: inherit;
+  }
+
+  :is(input:not([type="checkbox"]), select, textarea, button) {
+    min-block-size: var(--cc-control-min);
+    block-size: auto;
+  }
+
+  button {
+    padding: var(--cc-space-1) var(--cc-space-2);
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  button:not(:disabled):hover {
+    border-color: var(--cc-accent);
+  }
+
+  :is(button, input, select, textarea):focus-visible {
+    outline: 2px solid var(--cc-focus);
+    outline-offset: 2px;
+  }
+
+  :is(button, input, select, textarea):disabled {
+    opacity: .6;
+  }
+
+  textarea {
+    resize: vertical;
+  }
+
+  fieldset {
+    min-inline-size: 0;
+    border: 1px solid var(--cc-line);
+  }
+
+  .vileborn-background-card,
+  .vileborn-approach,
+  .vileborn-condition,
+  .vileborn-traits section {
+    background: var(--cc-panel);
+    border-color: var(--cc-line);
+    border-radius: var(--cc-radius-sm);
+  }
+
+  .vileborn-condition.marked,
+  .vileborn-out {
+    border-inline-start-color: var(--cc-wound);
+    color: var(--cc-wound);
+  }
+
+  .cc-sheet-powers {
+    border-inline-start: 3px solid var(--cc-darkness);
+  }
+
+  .cc-sheet-status {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--cc-space-2);
+  }
+
+  .cc-sheet-status-item {
+    background: var(--cc-panel);
+    color: var(--cc-muted);
+    padding: var(--cc-space-2);
+    border: 1px solid var(--cc-line);
+    border-radius: var(--cc-radius-sm);
+    min-inline-size: 0;
+  }
+
+  .cc-sheet-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--cc-space-2);
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .cc-tablist {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--cc-space-1);
+    min-inline-size: 0;
+  }
+
+  .cc-tab {
+    background: transparent;
+    border: 1px solid transparent;
+    border-bottom: 2px solid transparent;
+  }
+
+  .cc-tab[aria-selected="true"] {
+    border-color: transparent;
+    border-bottom-color: var(--cc-accent);
+    color: var(--cc-accent);
+  }
+
+  .cc-sheet-overview {
+    align-items: start;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+  }
+
+  .vileborn-approaches {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .vileborn-approach label select {
+    font-size: var(--cc-text-lg);
+    font-weight: 600;
+  }
+
+  .vileborn-roll-actions button {
+    flex: 1 1 45%;
+  }
+
+  .vileborn-traits,
+  .vileborn-conditions,
+  .vileborn-backgrounds {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr));
+  }
+
+  .cc-sheet-health {
+    border-inline-start: 2px solid var(--cc-wound);
+  }
+}
+
+@container cc-sheet (width >=1080px) {
+  .cc-theme-active .vileborn.sheet.actor.character .vileborn-sheet-body.cc-character-layout .vileborn-approaches {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+@container cc-sheet (width < 720px) {
+  .cc-theme-active .vileborn.sheet.actor.character .vileborn-sheet-body.cc-character-layout .cc-sheet-overview {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@container cc-sheet (width < 520px) {
+  .cc-theme-active .vileborn.sheet.actor.character .vileborn-sheet-body.cc-character-layout .vileborn-approaches {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cc-theme-active .vileborn.sheet.actor.character .vileborn-sheet-body.cc-character-layout .vileborn-header input {
+    font-size: var(--cc-text-lg);
+  }
+}
