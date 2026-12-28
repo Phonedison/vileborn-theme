@@ -1,3 +1,9 @@
+# v0.4.0 — Mechanical components
+
+- Reusable presentation renderer and responsive mechanical panels.
+- Gallery-only interaction and read-only demonstration.
+- Preserve system rules, permissions and existing integrations.
+
 # v0.3.0 — Primitives
 
 - Opt-in scoped styles for controls, panels, tags, markers and tabs.
