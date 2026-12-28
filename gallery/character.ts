@@ -16,6 +16,7 @@ const labels: Record<string, string> = {
   "CODEX.Tab.progression": "Progression",
   "CODEX.SheetNavigation": "Character sections",
   "CODEX.SwitchTheme": "Switch theme",
+  "CODEX.ApproachActionHint": "Hover or focus an action to see its name.",
   "CODEX.Noctis": "Noctis",
   "CODEX.Scriptorium": "Scriptorium",
 };
@@ -48,6 +49,9 @@ for (const [i, name] of names.entries()) {
 
   label.append(select);
   group.append(label);
+  const modifier = document.createElement("small");
+  modifier.textContent = "Test modifier: 0";
+  group.append(modifier);
 
   const actions = document.createElement("div");
   actions.className = "vileborn-roll-actions";
@@ -62,6 +66,12 @@ for (const [i, name] of names.entries()) {
   }
 
   group.append(actions);
+  const apply = document.createElement("button");
+  apply.type = "button";
+  apply.dataset.action = "characterCommand";
+  apply.dataset.command = "setApproach";
+  apply.textContent = "Apply";
+  group.append(apply);
   document.querySelector("#specimen-approaches")!.append(group);
 }
 
