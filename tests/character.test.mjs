@@ -145,3 +145,79 @@ test("character theme overrides, hidden panels and breakpoints stay scoped", () 
     Object.keys(JSON.parse(read("public/lang/pt-BR.json")).CODEX.Tab),
   );
 });
+
+test("approach glyph mapping accepts only known native action contracts", async () => {
+  const { approachActionIcon } =
+    await import("../src/applications/approach-controls.ts");
+
+  for (const kind of ["test", "reaction", "dark", "heritage"])
+    assert.equal(approachActionIcon({ action: "rollApproach", kind }), kind);
+
+  assert.equal(
+    approachActionIcon({ action: "characterCommand", command: "setApproach" }),
+    "apply",
+  );
+
+  assert.equal(
+    approachActionIcon({ action: "rollApproach", kind: "impulse" }),
+    undefined,
+  );
+
+  assert.equal(
+    approachActionIcon({ action: "characterCommand", command: "healWound" }),
+    undefined,
+  );
+
+  assert.equal(approachActionIcon({ kind: "test" }), undefined);
+});
+
+test("compact approach decoration preserves attributes and restores them", async () => {
+  const { refineApproachControls } =
+    await import("../src/applications/approach-controls.ts");
+  const attrs = new Map([
+    ["title", "Existing title"],
+    ["data-action", "rollApproach"],
+    ["data-kind", "test"],
+  ]);
+  const button = {
+    disabled: true,
+    textContent: "Teste",
+    dataset: {
+      action: "rollApproach",
+      kind: "test",
+      set ccActionIcon(value) {
+        attrs.set("data-cc-action-icon", value);
+      },
+    },
+    getAttribute: (key) => attrs.get(key) ?? null,
+    hasAttribute: (key) => attrs.has(key),
+    setAttribute: (key, value) => attrs.set(key, value),
+    removeAttribute: (key) => attrs.delete(key),
+  };
+  const root = new EventTarget();
+  root.querySelectorAll = () => [button];
+  const original = new Map(attrs);
+  const restore = refineApproachControls(root, { textContent: "Hint" });
+  assert.equal(attrs.get("data-cc-action-icon"), "test");
+  assert.equal(attrs.get("aria-label"), "Teste");
+  assert.equal(attrs.get("title"), "Existing title");
+  assert.equal(button.disabled, true);
+  assert.equal(button.textContent, "Teste");
+  restore();
+  assert.deepEqual(attrs, original);
+});
+
+test("refinement keeps navigation above approaches and scoped compact styles", () => {
+  const layout = read("src/applications/character-layout.ts");
+  assert.match(
+    layout,
+    /shell\.append\(\s*panel\(sections\.header,\s*"cc-sheet-hero"\),\s*nav,\s*status,\s*approaches,/,
+  );
+  assert.match(layout, /restoreApproaches\(\)/);
+  const css = read("src/styles/_character.scss");
+  assert.match(css, /\.vileborn-approach button\[data-cc-action-icon\]/);
+  assert.match(
+    css,
+    /\.vileborn-approach \.vileborn-roll-actions\s*\{\s*display:\s*contents/,
+  );
+});
