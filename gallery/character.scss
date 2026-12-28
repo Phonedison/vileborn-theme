@@ -11,7 +11,7 @@
 
 #character-specimen .vileborn-header,
 #character-specimen .vileborn-inline,
-#character-specimen .vileborn-roll-actions {
+#character-specimen .vileborn-sheet-body:not(.cc-character-layout) .vileborn-roll-actions {
   display: flex;
   flex-wrap: wrap;
   gap: .35rem;
@@ -23,7 +23,8 @@
   gap: .5rem;
 }
 
-#character-specimen :is(.vileborn-approach, .vileborn-condition, .vileborn-background-card) {
+#character-specimen .vileborn-sheet-body:not(.cc-character-layout) .vileborn-approach,
+#character-specimen :is(.vileborn-condition, .vileborn-background-card) {
   display: grid;
   gap: .35rem;
   padding: .5rem;
