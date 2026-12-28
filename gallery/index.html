@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en-US">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Twilight Codex — Laboratory</title>
+</head>
+
+<body>
+  <main class="lab">
+    <header><small>VILEBORN THEME / 0.1.0</small>
+      <h1>Twilight Codex</h1>
+      <p>Responsive Laboratory · Editorial Gothic UI</p>
+    </header>
+    <div class="toolbar"><label for="width">Sheet width <output id="size">900 px</output></label><input id="width"
+        type="range" min="320" max="1200" value="900"><button id="theme" type="button" aria-pressed="false">Light
+        theme</button></div>
+    <div class="stage">
+      <article class="cc-preview" id="preview" data-theme="dark">
+        <div class="hero"><small>ACT I · SESSION 03</small>
+          <h2>Lucien Voss</h2>
+          <p>Exile · Shadowy</p>
+        </div>
+        <nav aria-label="Sections"><button aria-current="page">Overview</button><button disabled>Powers</button><button
+            disabled>Bonds</button><button disabled>Progression</button></nav>
+        <section class="body">
+          <h3>Approaches</h3>
+          <div class="approaches" id="approaches"></div>
+          <div class="columns">
+            <div>
+              <section class="panel">
+                <h3>Identity</h3>
+                <h4>Exile</h4>
+                <p>Personality: Determined, Reserved</p>
+                <p>Training: Investigation, Combat</p>
+              </section>
+              <section class="panel heritage">
+                <h3>Heritage Somber
+                  <h4>Somber</h4>
+                  <div class="marks" id="marks"></div>
+                  <p>Impulse — narrative example.</p>
+              </section>
+              <section class="panel">
+                <h3>Motivations</h3>
+                <p>Aspiration · To find my place in the world.</p>
+                <p>Duty · To protect my companions.</p>
+              </section>
+            </div>
+            <div>
+              <section class="panel">
+                <h3>Integrity</h3>
+                <div class="marks" id="wounds"></div>
+                <h3>Conditions</h3>
+                <div id="conditions"></div>
+              </section>
+              <section class="panel">
+                <h3>Bonds</h3>
+                <p>Elara · 4</p>
+                <p>Adrian · 6</p>
+              </section>
+              <section class="panel">
+                <h3>Resources</h3>
+                <p>Lantern · permanent</p>
+                <p>Provisions · consumable</p>
+              </section>
+            </div>
+          </div>
+        </section>
+        <footer>TWILIGHT CODEX / INFRASTRUCTURE STUDY</footer>
+      </article>
+    </div>
+    <p class="note">Fictitious data. Markers are local demonstrations, not game rules. Additional tabs not yet
+      implemented.</p>
+  </main>
+  <script type="module" src="./main.ts"></script>
+</body>
+
+</html>
