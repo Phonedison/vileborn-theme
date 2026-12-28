@@ -1,4 +1,5 @@
 import { MODULE_ID, ROOT_CLASS, SYSTEM_ID } from "../config/module";
+import { createCharacterIntegration } from "./character";
 import type { HookHost, ThemeHost } from "./host";
 
 export const installTheme = (
@@ -6,8 +7,23 @@ export const installTheme = (
   getGame: () => ThemeHost | undefined,
   root: Pick<HTMLElement, "classList">,
 ): void => {
-  const apply = (enabled: boolean) =>
+  const character = createCharacterIntegration(
+    (key) => getGame()?.i18n?.localize(key) ?? key,
+  );
+
+  const apply = (enabled: boolean) => {
     root.classList.toggle(ROOT_CLASS, enabled);
+    character.refresh(enabled);
+  };
+
+  hooks.on("renderApplicationV2", (application, element) => {
+    if (
+      getGame()?.system?.id === SYSTEM_ID &&
+      getGame()?.settings?.get(MODULE_ID, "enabled") === true
+    ) {
+      character.render(application, element);
+    }
+  });
 
   hooks.once("init", () => {
     const game = getGame();
@@ -26,6 +42,7 @@ export const installTheme = (
 
   hooks.once("ready", () => {
     const game = getGame();
+
     apply(
       game?.system?.id === SYSTEM_ID &&
         game.settings?.get(MODULE_ID, "enabled") === true,
