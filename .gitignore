@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.log
+artwork/masters/*
+!artwork/masters/.gitkeep
