@@ -1,3 +1,4 @@
+import { bindMarkers, bindTabs } from "../src/primitives/interaction";
 import "../src/styles/main.scss";
 import "./gallery.scss";
 
@@ -113,12 +114,12 @@ for (const token of swatches) {
   $("swatches").append(item);
 }
 
-function updateSwatches() {
+const updateSwatches = () => {
   const style = getComputedStyle(preview);
   preview.querySelectorAll<HTMLElement>("[data-token]").forEach((el) => {
     el.textContent = style.getPropertyValue(`--cc-${el.dataset.token}`).trim();
   });
-}
+};
 
 $("theme").addEventListener("click", updateSwatches);
 updateSwatches();
@@ -126,13 +127,39 @@ updateSwatches();
 for (let i = 1; i <= 7; i++) {
   const row = document.createElement("div");
   row.className = "space-sample";
+
   const bar = document.createElement("span");
   bar.style.inlineSize = `var(--cc-space-${i})`;
+
   row.append(
     bar,
     document.createTextNode(
       `space-${i} · ${getComputedStyle(preview).getPropertyValue(`--cc-space-${i}`).trim()}`,
     ),
   );
+
   $("spacing").append(row);
 }
+
+bindMarkers($("primitive-markers"));
+bindTabs($("primitive-tabs"));
+
+preview
+  .querySelectorAll<HTMLButtonElement>("[data-demo-action]")
+  .forEach((button) => {
+    button.addEventListener("click", () => {
+      $("primitive-feedback").textContent =
+        `${button.dataset.demoAction} action activated.`;
+    });
+  });
+
+const required = $<HTMLInputElement>("primitive-invalid");
+
+required.addEventListener("input", () => {
+  const invalid = required.value.trim().length === 0;
+  required.setAttribute("aria-invalid", String(invalid));
+
+  $("primitive-error").textContent = invalid
+    ? "Enter a value."
+    : "Value entered.";
+});
