@@ -1,4 +1,4 @@
-# Vileborn Theme — Codex Crepuscular 0.4.0
+# Vileborn Theme — Codex Crepuscular 0.5.0
 
 Editorial Gothic UI. Targeting Vileborn System 1.0.0 and Foundry 14.371.
 
@@ -8,7 +8,7 @@ Node 22.12+ (Node 24 recommended). Run `npm install`, `npm run check`, `npm run 
 
 ## Installation
 
-After building, link the `dist` folder to `Data/modules/vileborn-theme`. Activate the module within a Vileborn world. In the module settings, enable "Editorial Gothic UI" (a local option, disabled by default). This version only applies responsive adjustments to the existing layout; the updated character sheet does not yet replace the original. Disable this setting to revert to the base layout.
+After building, link the `dist` folder to `Data/modules/vileborn-theme`. Activate the module within a Vileborn world. In the module settings, enable "Editorial Gothic UI" (a local option, disabled by default). This version reorganizes the native character sheet on render. Close and reopen the sheet after enabling. Disable the setting to restore the original structure.
 
 ## Scope
 
@@ -29,3 +29,7 @@ See [component contracts](docs/design/primitives.md). The gallery demonstrates l
 ## Mechanical components (0.4.0)
 
 See [presentation contract](docs/design/mechanics.md). The new gallery section demonstrates intents and read-only states, without replacing the Foundry sheet.
+
+## Character sheet (0.5.0)
+
+See [integration contract](docs/design/character-sheet.md). Native actions and forms are retained.

@@ -1,3 +1,9 @@
+# v0.5.0 — Responsive character sheet
+
+- Opt-in native character sheet composition with four tabs and persistent approaches.
+- Per-window theme and tab state; no game-document writes.
+- Restore native layout when disabled.
+
 # v0.4.0 — Mechanical components
 
 - Reusable presentation renderer and responsive mechanical panels.
