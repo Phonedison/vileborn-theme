@@ -79,7 +79,7 @@ button {
   cursor: pointer;
 }
 
-.cc-preview button {
+.cc-preview button:not(.cc-button, .cc-marker, .cc-tab) {
   color: var(--cc-ink);
   background: var(--cc-panel);
   border: 1px solid var(--cc-line);
@@ -87,12 +87,12 @@ button {
   padding: 8px;
 }
 
-.cc-preview button[disabled] {
+.cc-preview button:not(.cc-button, .cc-marker, .cc-tab)[disabled] {
   opacity: .55;
   cursor: default;
 }
 
-.cc-preview button:focus-visible {
+.cc-preview button:not(.cc-button, .cc-marker, .cc-tab):focus-visible {
   outline: var(--cc-focus-width) solid var(--cc-focus);
   outline-offset: var(--cc-focus-offset);
 }
