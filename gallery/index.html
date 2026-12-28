@@ -9,7 +9,7 @@
 
 <body>
   <main class="lab">
-    <header><small>VILEBORN THEME / 0.2.0</small>
+    <header><small>VILEBORN THEME / 0.3.0</small>
       <h1>Twilight Codex</h1>
       <p>Responsive Laboratory · Editorial Gothic UI</p>
     </header>
@@ -89,7 +89,78 @@
             <span class="darkness">◈ Darkness</span>
           </div>
         </section>
-        <footer>TWILIGHT CODEX / FOUNDATIONS STUDY</footer>
+        <section class="foundation-lab cc-stack" aria-labelledby="primitive-title">
+          <h3 id="primitive-title">Primitives · Interactive library</h3>
+          <div class="cc-grid">
+            <section class="cc-panel cc-stack">
+              <h4 class="cc-panel-title">Buttons</h4>
+              <div class="cc-cluster">
+                <button type="button" class="cc-button" data-variant="primary"
+                  data-demo-action="Primary">Primary</button>
+                <button type="button" class="cc-button" data-demo-action="Secondary">Secondary</button>
+                <button type="button" class="cc-button" data-variant="quiet" data-demo-action="Quiet">Quiet</button>
+                <button type="button" class="cc-button" data-variant="danger" data-demo-action="Danger">Danger</button>
+                <button type="button" class="cc-button" disabled>Disabled</button>
+              </div>
+              <output id="primitive-feedback" aria-live="polite">Choose an action.</output>
+              <hr class="cc-divider">
+              <h4 class="cc-panel-title">Tags and statuses</h4>
+              <div class="cc-cluster"><span class="cc-tag">Determined</span><span class="cc-tag">Investigation</span>
+              </div>
+              <div class="cc-cluster"><span class="cc-status" data-tone="success">✓ Success</span><span
+                  class="cc-status" data-tone="danger">× Setback</span><span class="cc-status" data-tone="warning">!
+                  Warning</span><span class="cc-status" data-tone="info">i Information</span><span class="cc-status"
+                  data-tone="darkness">◆ Darkness</span></div>
+            </section>
+            <section class="cc-panel cc-stack">
+              <h4 class="cc-panel-title">Form controls</h4>
+              <div class="cc-field"><label for="primitive-name">Name</label><input id="primitive-name" class="cc-input"
+                  type="text" value="Lucien Voss"></div>
+              <div class="cc-field"><label for="primitive-select">Example die</label><select id="primitive-select"
+                  class="cc-select">
+                  <option>D6</option>
+                  <option selected>D8</option>
+                  <option>D10</option>
+                </select></div>
+              <div class="cc-field"><label for="primitive-notes">Notes</label><textarea id="primitive-notes"
+                  class="cc-textarea" rows="2">A narrative example.</textarea></div>
+              <div class="cc-field"><label for="primitive-readonly">Read only</label><input id="primitive-readonly"
+                  class="cc-input" value="Somber" readonly></div>
+              <div class="cc-field"><label for="primitive-invalid">Required field</label><input id="primitive-invalid"
+                  class="cc-input" aria-invalid="true" aria-describedby="primitive-error" required><span
+                  class="cc-field-hint" id="primitive-error">Enter a value.</span></div>
+              <label class="cc-check"><input type="checkbox">Selected condition</label>
+              <label class="cc-check"><input type="checkbox" disabled>Unavailable</label>
+            </section>
+          </div>
+          <section class="cc-panel cc-stack" id="primitive-markers">
+            <h4 class="cc-panel-title">Markers · Local state only</h4>
+            <div class="cc-cluster"><button type="button" class="cc-marker" data-tone="darkness"
+                aria-pressed="true">9+</button><button type="button" class="cc-marker" data-tone="darkness"
+                aria-pressed="false">6+</button><button type="button" class="cc-marker" data-tone="darkness"
+                aria-pressed="false">3+</button><button type="button" class="cc-marker" data-tone="danger"
+                aria-pressed="false">Wound</button><button type="button" class="cc-marker" aria-pressed="false"
+                disabled>Locked</button></div>
+          </section>
+          <section class="cc-panel" id="primitive-tabs">
+            <h4 class="cc-panel-title">Keyboard-accessible tabs</h4>
+            <div class="cc-tablist" role="tablist" aria-label="Example sections">
+              <button type="button" class="cc-tab" role="tab" id="demo-tab-one" aria-controls="demo-panel-one"
+                aria-selected="true" tabindex="0">Overview</button>
+              <button type="button" class="cc-tab" role="tab" id="demo-tab-two" aria-controls="demo-panel-two"
+                aria-selected="false" tabindex="-1">Powers</button>
+              <button type="button" class="cc-tab" role="tab" id="demo-tab-three" aria-controls="demo-panel-three"
+                aria-selected="false" tabindex="-1" disabled>Unavailable</button>
+            </div>
+            <div class="cc-tabpanel" role="tabpanel" id="demo-panel-one" aria-labelledby="demo-tab-one" tabindex="0">
+              Overview content. Use arrow keys, Home or End to navigate.</div>
+            <div class="cc-tabpanel" role="tabpanel" id="demo-panel-two" aria-labelledby="demo-tab-two" tabindex="0"
+              hidden>Powers content. No actor data is changed.</div>
+            <div class="cc-tabpanel" role="tabpanel" id="demo-panel-three" aria-labelledby="demo-tab-three" tabindex="0"
+              hidden>Unavailable content.</div>
+          </section>
+        </section>
+        <footer>TWILIGHT CODEX / PRIMITIVES STUDY</footer>
       </article>
     </div>
     <p class="note">Fictitious data. Markers are local demonstrations, not game rules. Additional tabs not yet
