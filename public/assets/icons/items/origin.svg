@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <title>Origin — Yggdrasil</title>
+  <path d="M28.5 45C29.5 39 29 34 26 30C23 26 18 25 13 24L15 19C22 20 28 23 32 29C36 23 42 20 49 19L51 24C46 25 41 26 38 30C35 34 34.5 39 35.5 45C36 49 39 51 44 52L42 57C37 56 34 54 32 51C30 54 27 56 22 57L20 52C25 51 28 49 28.5 45Z"/>
+  <g fill="none" stroke="currentColor" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 30V5M32 21C23 17 20 12 19 7M32 21C41 17 44 12 45 7"/>
+    <path d="M26 26C15 23 11 18 8 13M38 26C49 23 53 18 56 13M19 24C13 29 8 28 4 25M45 24C51 29 56 28 60 25"/>
+    <path d="M30 46C24 46 18 45 13 49L7 54M34 46C40 46 46 45 51 49L57 54M26 51C21 54 18 56 16 60M38 51C43 54 46 56 48 60M32 49V60"/>
+  </g>
+</svg>

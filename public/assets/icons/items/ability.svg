@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <title>Ability</title>
+  <path d="M32 3 43 15 32 27 21 15Z M32 10 27.5 15 32 20 36.5 15Z" fill-rule="evenodd"/>
+  <path d="M8 32C10 29 13 29 16 31L26 38H39C43 38 45 40 45 43H29C27 43 27 47 29 47H44C47 47 49 45 51 43L57 35C59 33 62 35 60 39L51 53C49 56 45 58 40 58H23C19 58 16 56 13 53L4 44C2 42 3 39 5 37Z"/>
+</svg>
