@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <title>Reverie</title>
+  <path d="M35 3C16 2 3 16 3 33C3 49 16 61 32 61C44 61 54 54 59 43C49 51 35 51 25 43C12 32 17 13 35 3Z"/>
+  <path d="M25 30Q39 43 53 30L56 34Q39 50 22 34Z"/>
+  <path d="M30 38L27 44L31 46L35 40Z M38 41H42V48H38Z M45 40L49 46L53 44L50 37Z"/>
+  <path d="M46 5L49 13L57 16L49 19L46 27L43 19L35 16L43 13Z"/>
+</svg>

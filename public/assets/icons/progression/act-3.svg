@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor">
+  <title>Act III</title>
+  <path fill-rule="evenodd" d="M32 12C19 23 12 30 12 42V55H52V42C52 30 45 23 32 12ZM32 20C23 28 18 34 18 42V49H46V42C46 34 41 28 32 20Z"/>
+  <path d="M16 5 21 12 16 19 11 12Z M32 1 37 8 32 15 27 8Z M48 5 53 12 48 19 43 12Z M32 25 38 31 32 37 26 31Z M24 37 29 42 24 47 19 42Z M40 37 45 42 40 47 35 42Z M7 57H57V61H7Z"/>
+</svg>
