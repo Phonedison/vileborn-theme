@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <title>Corner ornament</title>
+  <g stroke="currentColor" stroke-linejoin="miter" stroke-linecap="butt">
+    <path d="M8 54V18L18 8H54" stroke-width="2.5"/>
+    <path d="M18 40V23L23 18H40" stroke-width="2"/>
+  </g>
+  <path fill="currentColor" d="M54 4 58 8 54 12 50 8Z M8 50 12 54 8 58 4 54Z"/>
+</svg>
